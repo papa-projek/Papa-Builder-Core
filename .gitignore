@@ -1,0 +1,11 @@
+.env
+.env.local
+node_modules/
+.next/
+.next-station-*/
+*.tsbuildinfo
+venv/
+.venv/
+__pycache__/
+logs/
+laporan_kesihatan_sistem.txt
